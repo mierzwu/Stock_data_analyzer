@@ -1,4 +1,3 @@
-// g++ -std=c++17 -o SDA SDA.cpp -lcurl
 #include <iostream>
 #include <string>
 #include <vector>
